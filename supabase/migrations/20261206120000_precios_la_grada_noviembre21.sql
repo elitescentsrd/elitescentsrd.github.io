@@ -1,7 +1,7 @@
 -- PRECIOS NUEVOS · CATÁLOGO LA GRADA DEL 21 DE NOVIEMBRE — 6 de diciembre de 2026
 --
 -- Qué hace (todo en una sola operación: si algo falla, no se cambia nada):
---   1. Actualiza el precio de 63 perfumes con los costos del catálogo de La Grada del 21 de noviembre, usando tu
+--   1. Actualiza el precio de 64 perfumes con los costos del catálogo de La Grada del 21 de noviembre, usando tu
 --      fórmula y la estrategia de cada perfume (la de siempre). Los que llegan a RD$7,000 o más quedan «Solo por
 --      encargo» (regla de siempre, la aplica la base sola).
 --   2. Guarda una copia de cómo estaban (private.precios_antes_lagrada_20261206), para poder deshacer.
@@ -10,7 +10,7 @@
 -- Este archivo NO trae costos (van en tu archivo privado). Los precios son a dos pagos (lo que guarda la base).
 --
 -- NO incluidos (revísalos a mano en el panel): multi-tamaño y saltos raros — Al Haramain Gold Edition, Diesel Plus Plus
--- Man, Mancera French Riviera. Te los paso aparte.
+-- Man. Te los paso aparte. (Mancera French Riviera SÍ va: es nicho caro de verdad, no era error.)
 --
 -- Cómo usarlo: GitHub → Actions → «Aplicar script en Supabase» → este archivo (primero «ensayar», luego «aplicar»).
 -- O Supabase → SQL Editor → pega TODO → Run. La primera línea dice «-- PRECIOS NUEVOS» y la última «-- FIN».
@@ -102,6 +102,7 @@ insert into cambios (id, nombre, antes, ahora) values
   (424, 'Armaf Eter Arabian Sky', 'RD$4,750', 'RD$4,950'),
   (456, 'Rayhaan Tropical Vibe', 'RD$4,950', 'RD$4,450'),
   (473, 'Valentino Uomo Born In Roma EDT', 'RD$9,850', 'RD$8,750'),
+  (478, 'Mancera French Riviera', 'RD$10,150', 'RD$34,550'),
   (507, 'Jimmy Choo I Want Choo Forever EDP', 'RD$6,950', 'RD$7,350'),
   (508, 'Moschino Toy 2 Gummy', 'RD$6,950', 'RD$7,450'),
   (509, 'Moschino Toy 2 Yummy', 'RD$6,950', 'RD$7,050'),
@@ -150,5 +151,5 @@ select cambio, hechos_ahora, ya_estaban, total-hechos_ahora-ya_estaban as sin_ca
      where not m.deshacer and (p.id is null or lower(p.name)<>lower(c.nombre) or (p.price<>c.antes and p.price<>c.ahora))
   ) r order by orden, cambio;
 
--- La primera vez verás los 63 en «hechos_ahora». Si lo repites: en «ya_estaban».
+-- La primera vez verás los 64 en «hechos_ahora». Si lo repites: en «ya_estaban».
 -- FIN
