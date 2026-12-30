@@ -253,13 +253,15 @@ assert(existsSync('archive/catalogo-legacy/catalogo.html'),'La copia archivada d
 {
   const { readdir, stat } = await import('node:fs/promises');
   const thumbs=(await readdir('img/productos/thumbs')).filter(f=>f.endsWith('.webp')), fulls=(await readdir('img/productos')).filter(f=>/\.jpg$/i.test(f));
-  assert.equal(thumbs.length,TOTAL,'Debe haber una miniatura WebP por perfume ('+TOTAL+')');
+  // Las fotos se suben antes de agregar el perfume a la base: puede haber de más, nunca de menos.
+  assert(fulls.length>=TOTAL,'Debe haber al menos una foto por perfume ('+TOTAL+')');
+  assert.equal(thumbs.length,fulls.length,'Debe haber una miniatura WebP por foto ('+fulls.length+')');
   for(const f of fulls) assert(thumbs.includes(f.replace(/\.jpg$/i,'.webp')),'Falta la miniatura de '+f);
   for(const f of thumbs){const s=(await stat('img/productos/thumbs/'+f)).size; assert(s>500&&s<40*1024,'La miniatura debe pesar menos de 40 KB: '+f+' '+s);}
   assert(!/<img src="\/img\/productos\/[0-9]/.test(html),'Las tarjetas no deben usar la foto grande, solo la miniatura');
   // Fotos grandes en WebP (más livianas) para la ficha y la página de cada perfume; el JPG queda para Google y Meta.
   const webps=(await readdir('img/productos/webp')).filter(f=>f.endsWith('.webp'));
-  assert.equal(webps.length,TOTAL,'Debe haber una foto WebP por perfume ('+TOTAL+')');
+  assert.equal(webps.length,fulls.length,'Debe haber una foto WebP por foto ('+fulls.length+')');
   for(const f of fulls){const w='img/productos/webp/'+f.replace(/\.jpg$/i,'.webp');assert(webps.includes(f.replace(/\.jpg$/i,'.webp')),'Falta la foto WebP de '+f);assert((await stat(w)).size<(await stat('img/productos/'+f)).size,'La foto WebP debe pesar menos que el JPG: '+f)}
   for(const p of products) if(/^\/img\/productos\/[^/]+\.jpg$/.test(p.image_url||'')) assert.equal(p.image_webp,p.image_url.replace('/img/productos/','/img/productos/webp/').replace(/\.jpg$/,'.webp'),'Ruta WebP de #'+p.id);
 }
@@ -272,7 +274,7 @@ assert(existsSync('archive/catalogo-legacy/catalogo.html'),'La copia archivada d
     const m=/^([0-9]{4,})-[a-z0-9-]+\.(jpe?g|png|webp)$/i.exec(f); assert(m,'Nombre de foto no válido: '+f);
     assert(!byId.has(Number(m[1])),'Foto duplicada para el ID '+Number(m[1])); byId.set(Number(m[1]),f);
   }
-  assert.equal(files.length,TOTAL,'Debe haber una foto individual por perfume en img/productos ('+TOTAL+')');
+  assert(files.length>=TOTAL,'Debe haber al menos una foto individual por perfume en img/productos ('+TOTAL+')');
   for(const p of products){
     const f=byId.get(Number(p.id)); assert(f,'Falta la foto de #'+p.id+' '+p.name);
     const buf=await readFile('img/productos/'+f), size=imageSize(buf), kb=buf.length;
