@@ -24,7 +24,9 @@ const precios2609 = JSON.parse(await readFile('data/precios-2026-09.json', 'utf8
 // un archivo llegan todos juntos a la tienda cuando se aplica su script.
 const nuevos2609 = JSON.parse(await readFile('data/perfumes-nuevos-2026-09.json', 'utf8'));
 const nuevos2610 = JSON.parse(await readFile('data/perfumes-nuevos-2026-10.json', 'utf8'));
-const tandasNuevos = [nuevos2609, nuevos2610];
+const nuevos2611 = JSON.parse(await readFile('data/perfumes-nuevos-2026-11.json', 'utf8'));
+const nuevos2612 = JSON.parse(await readFile('data/perfumes-nuevos-2026-12.json', 'utf8'));
+const tandasNuevos = [nuevos2609, nuevos2610, nuevos2611, nuevos2612];
 const perfumesNuevos = Object.assign({}, ...tandasNuevos.map(t => t.perfumes));
 const idsNuevos = new Set(Object.keys(perfumesNuevos).map(Number)), notasPendientes = new Set(tandasNuevos.flatMap(t => t.notas_pendientes.map(Number)));
 const inspirado = JSON.parse(await readFile('data/inspirado-en.json', 'utf8')).perfumes;
@@ -53,7 +55,7 @@ assert(N >= BASE - ocultables.size && N <= TOTAL, 'Deben pre-renderizarse entre 
     assert(nuevosVisibles === 0 || nuevosVisibles === ids.length, 'Los perfumes nuevos de ' + tanda.aplicar_con + ' llegan todos juntos (hay ' + nuevosVisibles + ' de ' + ids.length + ')');
     assert.equal(Math.min(...ids), tanda.primer_id); assert.equal(Math.max(...ids), tanda.ultimo_id);
   }
-  assert.equal(nuevos2610.primer_id, nuevos2609.ultimo_id + 1, 'Los números de octubre siguen a los de septiembre');
+  for (let i = 1; i < tandasNuevos.length; i++) assert.equal(tandasNuevos[i].primer_id, tandasNuevos[i - 1].ultimo_id + 1, 'Los números de cada tanda siguen a los de la anterior');
   for (const p of products.filter(x => idsNuevos.has(Number(x.id)))) {
     const n = perfumesNuevos[String(p.id)];
     assert.equal(p.name, n.name, 'Nombre del perfume nuevo #' + p.id);

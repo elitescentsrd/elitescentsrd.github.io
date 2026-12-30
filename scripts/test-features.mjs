@@ -15,7 +15,7 @@ const [indexHtml, template, tiendaJs, adminHtml, adminJs, checkoutHtml, customer
 const products = JSON.parse(await read('perfumes.json'));
 // 420 perfumes + los nuevos de La Grada (cuando se aplica su script); algunos pueden estar ocultos (data/precios-2026-09.json).
 const ocultables = JSON.parse(await read('data/precios-2026-09.json')).ocultos.length;
-const tandasNuevos = await Promise.all(['data/perfumes-nuevos-2026-09.json', 'data/perfumes-nuevos-2026-10.json'].map(async f => JSON.parse(await read(f))));
+const tandasNuevos = await Promise.all(['data/perfumes-nuevos-2026-09.json', 'data/perfumes-nuevos-2026-10.json', 'data/perfumes-nuevos-2026-11.json', 'data/perfumes-nuevos-2026-12.json'].map(async f => JSON.parse(await read(f))));
 const nuevosTotal = tandasNuevos.reduce((n, t) => n + Object.keys(t.perfumes).length, 0);
 assert(products.length >= 420 - ocultables && products.length <= 420 + nuevosTotal, 'Productos visibles fuera de rango: ' + products.length);
 const runUmd = async file => { const ctx = { module: { exports: {} } }; vm.runInNewContext(await read(file), ctx, { filename: file }); return ctx.module.exports; };

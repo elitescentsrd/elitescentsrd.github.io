@@ -1,0 +1,28 @@
+{
+  "descripcion": "Elivi Sectio 99 y Rasasi Hawas Ice Freeze. Se aplican juntos: supabase/migrations/20261113120000_elivi_sectio_99.sql y supabase/migrations/20261114120000_rasasi_hawas_ice_freeze.sql.",
+  "aplicar_con": "supabase/migrations/20261114120000_rasasi_hawas_ice_freeze.sql",
+  "primer_id": 539,
+  "ultimo_id": 540,
+  "notas_pendientes": [
+    539,
+    540
+  ],
+  "perfumes": {
+    "539": {
+      "name": "Elivi Sectio 99 Extrait de Parfum",
+      "brand": "Elivi",
+      "gender": "unisex",
+      "size": "50 ML",
+      "price": "RD$11,200",
+      "foto": "img/productos/0539-elivi-sectio-99.jpg"
+    },
+    "540": {
+      "name": "Rasasi Hawas Ice Freeze",
+      "brand": "Rasasi",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$4,050",
+      "foto": "img/productos/0540-rasasi-hawas-ice-freeze.jpg"
+    }
+  }
+}
