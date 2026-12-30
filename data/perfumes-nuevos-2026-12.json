@@ -1,0 +1,577 @@
+{
+  "descripcion": "Perfumes de La Grada (catálogo del 21 de noviembre y lanzamientos del 30 de diciembre de 2026) que no estaban en la tienda, sin costos. Los aplica supabase/migrations/20261230130000_perfumes_nuevos_la_grada.sql.",
+  "aplicar_con": "supabase/migrations/20261230130000_perfumes_nuevos_la_grada.sql",
+  "primer_id": 541,
+  "ultimo_id": 603,
+  "notas_pendientes": [
+    541,
+    542,
+    543,
+    544,
+    545,
+    546,
+    547,
+    548,
+    549,
+    550,
+    551,
+    552,
+    553,
+    554,
+    555,
+    556,
+    557,
+    558,
+    559,
+    560,
+    561,
+    562,
+    563,
+    564,
+    565,
+    566,
+    567,
+    568,
+    569,
+    570,
+    571,
+    572,
+    573,
+    574,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    584,
+    585,
+    586,
+    587,
+    588,
+    589,
+    590,
+    591,
+    592,
+    593,
+    594,
+    595,
+    596,
+    597,
+    598,
+    599,
+    600,
+    601,
+    602,
+    603
+  ],
+  "perfumes": {
+    "541": {
+      "name": "Xerjoff X Lamborghini Avanguardia EDP",
+      "brand": "Xerjoff",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$35,850",
+      "foto": "img/productos/0541-xerjoff-x-lamborghini-avanguardia-edp.jpg"
+    },
+    "542": {
+      "name": "Xerjoff X Lamborghini Fierezza EDP",
+      "brand": "Xerjoff",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$35,850",
+      "foto": "img/productos/0542-xerjoff-x-lamborghini-fierezza-edp.jpg"
+    },
+    "543": {
+      "name": "Xerjoff X Lamborghini Perseveranza EDP",
+      "brand": "Xerjoff",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$35,850",
+      "foto": "img/productos/0543-xerjoff-x-lamborghini-perseveranza-edp.jpg"
+    },
+    "544": {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 EDP",
+      "brand": "Maison Francis Kurkdjian",
+      "gender": "unisex",
+      "size": "70 ML",
+      "price": "RD$31,650",
+      "foto": "img/productos/0544-maison-francis-kurkdjian-baccarat-rouge-540-edp.jpg"
+    },
+    "545": {
+      "name": "Creed Green Irish Tweed EDP",
+      "brand": "Creed",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$26,550",
+      "foto": "img/productos/0545-creed-green-irish-tweed-edp.jpg"
+    },
+    "546": {
+      "name": "Initio Musk Therapy Extrait de Parfum",
+      "brand": "Initio",
+      "gender": "unisex",
+      "size": "90 ML",
+      "price": "RD$19,850",
+      "foto": "img/productos/0546-initio-musk-therapy-extrait-de-parfum.jpg"
+    },
+    "547": {
+      "name": "Xerjoff 1861 Naxos EDP",
+      "brand": "Xerjoff",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$16,850",
+      "foto": "img/productos/0547-xerjoff-1861-naxos-edp.jpg"
+    },
+    "548": {
+      "name": "Lorenzo Pazzaglia Tropikalys Karma Extrait de Parfum",
+      "brand": "Lorenzo Pazzaglia",
+      "gender": "unisex",
+      "size": "50 ML",
+      "price": "RD$14,550",
+      "foto": "img/productos/0548-lorenzo-pazzaglia-tropikalys-karma-extrait-de-parfum.jpg"
+    },
+    "549": {
+      "name": "Lorenzo Pazzaglia Adam & Eve's Dress Extrait de Parfum",
+      "brand": "Lorenzo Pazzaglia",
+      "gender": "unisex",
+      "size": "50 ML",
+      "price": "RD$14,150",
+      "foto": "img/productos/0549-lorenzo-pazzaglia-adam-y-eves-dress-extrait-de-parfum.jpg"
+    },
+    "550": {
+      "name": "Lorenzo Pazzaglia Sex Sea Extrait de Parfum",
+      "brand": "Lorenzo Pazzaglia",
+      "gender": "unisex",
+      "size": "50 ML",
+      "price": "RD$14,150",
+      "foto": "img/productos/0550-lorenzo-pazzaglia-sex-sea-extrait-de-parfum.jpg"
+    },
+    "551": {
+      "name": "Chanel Chance EDP",
+      "brand": "Chanel",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$12,650",
+      "foto": "img/productos/0551-chanel-chance-edp.jpg"
+    },
+    "552": {
+      "name": "Chanel Coco Mademoiselle EDP",
+      "brand": "Chanel",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$12,350",
+      "foto": "img/productos/0552-chanel-coco-mademoiselle-edp.jpg"
+    },
+    "553": {
+      "name": "YSL Libre Berry Crush EDP Women",
+      "brand": "Yves Saint Laurent",
+      "gender": "mujer",
+      "size": "90 ML",
+      "price": "RD$11,450",
+      "foto": "img/productos/0553-ysl-libre-berry-crush-edp-women.jpg"
+    },
+    "554": {
+      "name": "Chanel Allure Homme Sport Cologne",
+      "brand": "Chanel",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$11,250",
+      "foto": "img/productos/0554-chanel-allure-homme-sport-cologne.jpg"
+    },
+    "555": {
+      "name": "Versace Yellow Diamond EDT Women",
+      "brand": "Versace",
+      "gender": "mujer",
+      "size": "200 ML",
+      "price": "RD$10,150",
+      "foto": "img/productos/0555-versace-yellow-diamond-edt-women.jpg"
+    },
+    "556": {
+      "name": "Armani My Way EDP Women",
+      "brand": "Giorgio Armani",
+      "gender": "mujer",
+      "size": "90 ML",
+      "price": "RD$9,750",
+      "foto": "img/productos/0556-armani-my-way-edp-women.jpg"
+    },
+    "557": {
+      "name": "Tom Ford Ombré Leather EDP",
+      "brand": "Tom Ford",
+      "gender": "unisex",
+      "size": "50 ML",
+      "price": "RD$9,350",
+      "foto": "img/productos/0557-tom-ford-ombre-leather-edp.jpg"
+    },
+    "558": {
+      "name": "Paco Rabanne Fame In Love Parfum Elixir Women Refillable",
+      "brand": "Paco Rabanne",
+      "gender": "mujer",
+      "size": "80 ML",
+      "price": "RD$8,950",
+      "foto": "img/productos/0558-paco-rabanne-fame-in-love-parfum-elixir-women-refillable.jpg"
+    },
+    "559": {
+      "name": "Givenchy Gentleman Réserve Privée EDP Men",
+      "brand": "Givenchy",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$8,150",
+      "foto": "img/productos/0559-givenchy-gentleman-reserve-privee-edp-men.jpg"
+    },
+    "560": {
+      "name": "Givenchy Gentleman Society Ambrée EDP Men",
+      "brand": "Givenchy",
+      "gender": "hombre",
+      "size": "60 ML",
+      "price": "RD$7,850",
+      "foto": "img/productos/0560-givenchy-gentleman-society-ambree-edp-men.jpg"
+    },
+    "561": {
+      "name": "Versace Crystal Noir EDT",
+      "brand": "Versace",
+      "gender": "mujer",
+      "size": "90 ML",
+      "price": "RD$7,050",
+      "foto": "img/productos/0561-versace-crystal-noir-edt.jpg"
+    },
+    "562": {
+      "name": "Dolce & Gabbana Pour Femme EDP Women",
+      "brand": "Dolce & Gabbana",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$6,950",
+      "foto": "img/productos/0562-dolce-y-gabbana-pour-femme-edp-women.jpg"
+    },
+    "563": {
+      "name": "Hugo Boss Bottled Tonic EDT Men",
+      "brand": "Hugo Boss",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$5,650",
+      "foto": "img/productos/0563-hugo-boss-bottled-tonic-edt-men.jpg"
+    },
+    "564": {
+      "name": "French Avenue Amber Empire",
+      "brand": "French Avenue",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$4,850",
+      "foto": "img/productos/0564-french-avenue-amber-empire.jpg"
+    },
+    "565": {
+      "name": "Arabiyat Prestige Mahd Al Dhahab EDP",
+      "brand": "Arabiyat Prestige",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$4,850",
+      "foto": "img/productos/0565-arabiyat-prestige-mahd-al-dhahab-edp.jpg"
+    },
+    "566": {
+      "name": "Hugo Boss In Motion EDT Men",
+      "brand": "Hugo Boss",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$4,850",
+      "foto": "img/productos/0566-hugo-boss-in-motion-edt-men.jpg"
+    },
+    "567": {
+      "name": "Bharara Rome Elixir Parfum Men",
+      "brand": "Bharara",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$4,050",
+      "foto": "img/productos/0567-bharara-rome-elixir-parfum-men.jpg"
+    },
+    "568": {
+      "name": "Bharara Rome My Spirit EDP Men",
+      "brand": "Bharara",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$4,050",
+      "foto": "img/productos/0568-bharara-rome-my-spirit-edp-men.jpg"
+    },
+    "569": {
+      "name": "Bharara Rome La Bomba",
+      "brand": "Bharara",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$3,850",
+      "foto": "img/productos/0569-bharara-rome-la-bomba.jpg"
+    },
+    "570": {
+      "name": "Afnan Zimaya Mazaaj Infused EDP",
+      "brand": "Afnan",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$3,550",
+      "foto": "img/productos/0570-afnan-zimaya-mazaaj-infused-edp.jpg"
+    },
+    "571": {
+      "name": "Afnan 9 PM Pour Femme",
+      "brand": "Afnan",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$3,550",
+      "foto": "img/productos/0571-afnan-9-pm-pour-femme.jpg"
+    },
+    "572": {
+      "name": "Bharara Champagne Blue",
+      "brand": "Bharara",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$3,150",
+      "foto": "img/productos/0572-bharara-champagne-blue.jpg"
+    },
+    "573": {
+      "name": "Cuba Green EDT Men",
+      "brand": "Cuba",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$2,050",
+      "foto": "img/productos/0573-cuba-green-edt-men.jpg"
+    },
+    "574": {
+      "name": "Carolina Herrera La Bomba EDP",
+      "brand": "Carolina Herrera",
+      "gender": "mujer",
+      "size": "80 ML",
+      "price": "RD$11,450",
+      "foto": "img/productos/0574-carolina-herrera-la-bomba-edp.jpg"
+    },
+    "575": {
+      "name": "212 VIP Rosé NY Rodeo Limited Edition EDP Women",
+      "brand": "Carolina Herrera",
+      "gender": "mujer",
+      "size": "80 ML",
+      "price": "RD$8,650",
+      "foto": "img/productos/0575-212-vip-rose-ny-rodeo-limited-edition-edp-women.jpg"
+    },
+    "576": {
+      "name": "Versace Dylan Blue Pour Femme EDP",
+      "brand": "Versace",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$7,350",
+      "foto": "img/productos/0576-versace-dylan-blue-pour-femme-edp.jpg"
+    },
+    "577": {
+      "name": "Armani Stronger With You Parfum",
+      "brand": "Giorgio Armani",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$9,550",
+      "foto": "img/productos/0577-armani-stronger-with-you-parfum.jpg"
+    },
+    "578": {
+      "name": "Valentino Donna Born In Roma Yellow Dream EDP",
+      "brand": "Valentino",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$9,550",
+      "foto": "img/productos/0578-valentino-donna-born-in-roma-yellow-dream-edp.jpg"
+    },
+    "579": {
+      "name": "Paco Rabanne Phantom In Red Parfum Elixir Men",
+      "brand": "Paco Rabanne",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$8,750",
+      "foto": "img/productos/0579-paco-rabanne-phantom-in-red-parfum-elixir-men.jpg"
+    },
+    "580": {
+      "name": "Nautica Voyage Sport",
+      "brand": "Nautica",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$3,250",
+      "foto": "img/productos/0580-nautica-voyage-sport.jpg"
+    },
+    "581": {
+      "name": "Lattafa Khamrah Mira EDP Women",
+      "brand": "Lattafa",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$4,250",
+      "foto": "img/productos/0581-lattafa-khamrah-mira-edp-women.jpg"
+    },
+    "582": {
+      "name": "Barakkat Rouge 540 White EDP",
+      "brand": "Barakkat",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$3,050",
+      "foto": "img/productos/0582-barakkat-rouge-540-white-edp.jpg"
+    },
+    "583": {
+      "name": "Armaf Odyssey Soda Pop",
+      "brand": "Armaf",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$4,050",
+      "foto": "img/productos/0583-armaf-odyssey-soda-pop.jpg"
+    },
+    "584": {
+      "name": "Armaf Odyssey Nexus",
+      "brand": "Armaf",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$4,050",
+      "foto": "img/productos/0584-armaf-odyssey-nexus.jpg"
+    },
+    "585": {
+      "name": "Armaf Odyssey Li'chi Lush",
+      "brand": "Armaf",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$4,050",
+      "foto": "img/productos/0585-armaf-odyssey-lichi-lush.jpg"
+    },
+    "586": {
+      "name": "Armaf Odyssey French Kiss",
+      "brand": "Armaf",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$4,050",
+      "foto": "img/productos/0586-armaf-odyssey-french-kiss.jpg"
+    },
+    "587": {
+      "name": "Armaf Odyssey Mandarin Sky Vintage",
+      "brand": "Armaf",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$3,250",
+      "foto": "img/productos/0587-armaf-odyssey-mandarin-sky-vintage.jpg"
+    },
+    "588": {
+      "name": "Armaf Odyssey Diam Black",
+      "brand": "Armaf",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$3,850",
+      "foto": "img/productos/0588-armaf-odyssey-diam-black.jpg"
+    },
+    "589": {
+      "name": "Armaf Odyssey Aqua Elixir",
+      "brand": "Armaf",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$4,150",
+      "foto": "img/productos/0589-armaf-odyssey-aqua-elixir.jpg"
+    },
+    "590": {
+      "name": "Armaf Odyssey Pink Venom",
+      "brand": "Armaf",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$4,350",
+      "foto": "img/productos/0590-armaf-odyssey-pink-venom.jpg"
+    },
+    "591": {
+      "name": "Set Lattafa Khamrah Collection 4PCS",
+      "brand": "Sets",
+      "gender": "unisex",
+      "size": "4 x 25 ML",
+      "price": "RD$4,350",
+      "foto": "img/productos/0591-set-lattafa-khamrah-collection-4pcs.jpg"
+    },
+    "592": {
+      "name": "Lattafa Qimmah For Women",
+      "brand": "Lattafa",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$2,550",
+      "foto": "img/productos/0592-lattafa-qimmah-for-women.jpg"
+    },
+    "593": {
+      "name": "Lattafa Asad Polar",
+      "brand": "Lattafa",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$3,550",
+      "foto": "img/productos/0593-lattafa-asad-polar.jpg"
+    },
+    "594": {
+      "name": "Armaf Club de Nuit Intense Overdose",
+      "brand": "Armaf",
+      "gender": "hombre",
+      "size": "105 ML",
+      "price": "RD$3,750",
+      "foto": "img/productos/0594-armaf-club-de-nuit-intense-overdose.jpg"
+    },
+    "595": {
+      "name": "Armaf Club de Nuit Bling",
+      "brand": "Armaf",
+      "gender": "unisex",
+      "size": "105 ML",
+      "price": "RD$3,850",
+      "foto": "img/productos/0595-armaf-club-de-nuit-bling.jpg"
+    },
+    "596": {
+      "name": "Al Haramain Aqua Dubai 100 ML",
+      "brand": "Al Haramain",
+      "gender": "unisex",
+      "size": "100 ML",
+      "price": "RD$4,350",
+      "foto": "img/productos/0596-al-haramain-aqua-dubai-100-ml.jpg"
+    },
+    "597": {
+      "name": "Set Lattafa Badee Al Oud Noble Blush 2PCS",
+      "brand": "Sets",
+      "gender": "mujer",
+      "size": "Set 2 piezas",
+      "price": "RD$3,550",
+      "foto": "img/productos/0597-set-lattafa-badee-al-oud-noble-blush-2pcs.jpg"
+    },
+    "598": {
+      "name": "212 NYC EDT Women",
+      "brand": "Carolina Herrera",
+      "gender": "mujer",
+      "size": "100 ML",
+      "price": "RD$4,750",
+      "foto": "img/productos/0598-212-nyc-edt-women.jpg"
+    },
+    "599": {
+      "name": "Azzaro Wanted By Night EDP Men",
+      "brand": "Azzaro",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$6,150",
+      "foto": "img/productos/0599-azzaro-wanted-by-night-edp-men.jpg"
+    },
+    "600": {
+      "name": "Gucci Guilty Pour Homme EDT",
+      "brand": "Gucci",
+      "gender": "hombre",
+      "size": "",
+      "price": "RD$4,950",
+      "foto": "img/productos/0600-gucci-guilty-pour-homme-edt.jpg"
+    },
+    "601": {
+      "name": "Polo Blue EDT Men",
+      "brand": "Ralph Lauren",
+      "gender": "hombre",
+      "size": "40 ML",
+      "price": "RD$3,750",
+      "foto": "img/productos/0601-polo-blue-edt-men.jpg"
+    },
+    "602": {
+      "name": "F by Ferragamo Black EDT Men",
+      "brand": "Salvatore Ferragamo",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$4,250",
+      "foto": "img/productos/0602-f-by-ferragamo-black-edt-men.jpg"
+    },
+    "603": {
+      "name": "Moschino Toy Boy 2",
+      "brand": "Moschino",
+      "gender": "hombre",
+      "size": "100 ML",
+      "price": "RD$4,750",
+      "foto": "img/productos/0603-moschino-toy-boy-2.jpg"
+    }
+  }
+}
